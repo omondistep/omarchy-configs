@@ -27,3 +27,7 @@ require("default.hypr.toggles")
 
 -- Add any other personal Hyprland configuration below.
 -- o.window("qemu", { workspace = "5" })
+
+-- Media apps always open on workspace 9.
+o.window(".*youtube.*", { workspace = "9" })
+o.window("spotify", { workspace = "9" })
