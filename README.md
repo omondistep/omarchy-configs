@@ -9,7 +9,7 @@ Personal Omarchy settings, ready to restore on a fresh install.
 - Custom `sondiek.dashboard` shell plugin
 - Terminal configs for foot, Alacritty, Ghostty, and Kitty
 - Saved workspace layout default (`scrolling` on every workspace)
-- YouTube launcher pinned to Brave
+- YouTube launcher and `SUPER + SHIFT + Y` hotkey pinned to Brave
 - Post-update hooks that reassert both of the above after `omarchy update`
 
 Not included: `~/.XCompose` (it contains a personal email address), browser

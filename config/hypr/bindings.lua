@@ -26,5 +26,8 @@
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
 
+-- YouTube stays in Brave even though the default browser is Chrome.
+o.rebind("SUPER + SHIFT + Y", "YouTube (Brave)", { launch = "brave --app=\"https://youtube.com/\"" })
+
 -- Personal dashboard plugin (bar widget + hotkey panel).
 o.bind("SUPER + D", "Dashboard", { panel = "sondiek.dashboard" })
