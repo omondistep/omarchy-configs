@@ -1,0 +1,26 @@
+# type	repo path	path relative to $HOME
+file	config/hypr/autostart.lua	.config/hypr/autostart.lua
+file	config/hypr/bindings.lua	.config/hypr/bindings.lua
+file	config/hypr/hyprland.lua	.config/hypr/hyprland.lua
+file	config/hypr/hyprsunset.conf	.config/hypr/hyprsunset.conf
+file	config/hypr/input.lua	.config/hypr/input.lua
+file	config/hypr/looknfeel.lua	.config/hypr/looknfeel.lua
+file	config/hypr/monitors.lua	.config/hypr/monitors.lua
+file	config/hypr/xdph.conf	.config/hypr/xdph.conf
+file	config/hypr/.luarc.json	.config/hypr/.luarc.json
+file	config/omarchy/shell.json	.config/omarchy/shell.json
+file	config/omarchy/extensions/omarchy-menu.jsonc	.config/omarchy/extensions/omarchy-menu.jsonc
+file	config/omarchy/defaults/agent	.config/omarchy/defaults/agent
+file	config/omarchy/defaults/dictation	.config/omarchy/defaults/dictation
+file	config/omarchy/branding/about.txt	.config/omarchy/branding/about.txt
+file	config/omarchy/hooks/post-update.d/keep-scrolling-layout.sh	.config/omarchy/hooks/post-update.d/keep-scrolling-layout.sh
+file	config/omarchy/hooks/post-update.d/keep-youtube-brave.sh	.config/omarchy/hooks/post-update.d/keep-youtube-brave.sh
+file	config/omarchy/hooks/theme-set.d/10-owe-sync	.config/omarchy/hooks/theme-set.d/10-owe-sync
+dir	config/omarchy/plugins/sondiek.dashboard	.config/omarchy/plugins/sondiek.dashboard
+link	config/omarchy/plugins/superwhisper-panel	.config/omarchy/plugins/superwhisper-panel
+file	state/omarchy/workspace-layouts/default.lua	.local/state/omarchy/workspace-layouts/default.lua
+file	applications/YouTube.desktop	.local/share/applications/YouTube.desktop
+file	config/terminal/alacritty.toml	.config/alacritty/alacritty.toml
+file	config/terminal/foot.ini	.config/foot/foot.ini
+file	config/terminal/ghostty.conf	.config/ghostty/config
+file	config/terminal/kitty.conf	.config/kitty/kitty.conf

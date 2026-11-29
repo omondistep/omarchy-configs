@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sondiek.dashboard",
+  "name": "Dashboard",
+  "version": "1.0.0",
+  "author": "sondiek",
+  "description": "System stats, quick actions, notes, checklists, and reminders in one bar widget and hotkey panel",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Dashboard",
+    "description": "System stats, quick actions, notes, checklists, and reminders",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
